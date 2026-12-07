@@ -115,7 +115,7 @@ class _SurahChatScreenState extends State<SurahChatScreen> {
         const SnackBar(
           duration: Duration(seconds: 4),
           content: Text(
-            'ميزة التلقين آية بآية غير متوفرة بصوت هذا القارئ حالياً. اختر العفاسي أو السديس أو المنشاوي أو محمد أيوب للتلقين.',
+            'ميزة التلقين آية بآية غير متوفرة بصوت هذا القارئ حالياً. اختر العفاسي أو السديس أو ا��منشاوي أو محمد �[...]' ,
           ),
         ),
       );
@@ -237,8 +237,7 @@ class _SurahChatScreenState extends State<SurahChatScreen> {
                               const Icon(Icons.wifi_off, size: 64, color: Colors.grey),
                               const SizedBox(height: 12),
                               Text(
-                                'تعذر تحميل نص السورة
-تأكد من اتصال الإنترنت وحاول مرة أخرى',
+                                'تعذر تحميل نص السورة\nتأكد من اتصال الإنترنت وحاول مرة أخرى',
                                 textAlign: TextAlign.center,
                                 style: TextStyle(fontSize: 20, color: textColor),
                               ),
