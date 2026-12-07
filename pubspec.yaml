@@ -1,0 +1,38 @@
+name: ummi_quran
+description: تطبيق رتّل للقرآن الكريم والأذكار والأذان بواجهة مبسطة تشبه الواتساب
+publish_to: 'none'
+version: 3.0.0+3
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  just_audio: ^0.9.40
+  just_audio_background: ^0.0.1-beta.13
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  adhan: ^2.0.0+1
+  share_plus: ^10.0.2
+  flutter_tts: ^4.0.2
+  geolocator: ^13.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/surahs/
+    - assets/icon/
+  fonts:
+    - family: AmiriQuran
+      fonts:
+        - asset: assets/fonts/AmiriQuran-Regular.ttf
